@@ -1,0 +1,47 @@
+<mvc:View
+    controllerName="com.project.project2.project2.controller.Detail"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="_IDGenPage3"
+        title="Product Details"
+        showNavButton="true"
+        navButtonPress="onNavBack">
+
+        <content>
+            <VBox id="_IDGenVBox1" class="sapUiMediumMargin">
+
+                <Text id="_IDGenText" text="Product: {/name}" />
+                <Text id="_IDGenText1" text="Available Quantity: {/quantity}" />
+                <Text id="_IDGenText2" text="Unit Price: {/price} INR" />
+                <Text id="_IDGenText3" text="Warehouse: {/warehouse}" />
+                <Text id="_IDGenText4" text="Supplier: {/supplier}" />
+
+                <Title id="_IDGenTitle1" text="Purchase Section"
+                       level="H4"
+                       class="sapUiLargeMarginTop"/>
+
+                <Input id="_IDGenInput"
+                    placeholder="Enter Quantity"
+                    value="{calc>/buyQty}"
+                    type="Number"
+                    liveChange="onQuantityChange"
+                    width="200px"/>
+
+                <Text id="_IDGenText5" text="Subtotal: {calc>/subtotal} INR" />
+                <Text id="_IDGenText6" text="Discount (5%): {calc>/discount} INR" />
+                <Text id="_IDGenText7" text="GST (18%): {calc>/tax} INR" />
+                <Text id="_IDGenText8" text="Final Amount: {calc>/finalTotal} INR"
+                      class="sapUiMediumMarginTop"/>
+
+                <Button id="_IDGenButton1"
+                    text="Confirm Order"
+                    type="Emphasized"
+                    press="onAddToCart"
+                    class="sapUiMediumMarginTop"/>
+
+            </VBox>
+        </content>
+    </Page>
+
+</mvc:View>

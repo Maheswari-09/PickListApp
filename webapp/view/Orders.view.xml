@@ -1,0 +1,43 @@
+<mvc:View
+    controllerName="com.project.project2.project2.controller.Orders"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="_IDGenPage1"
+        title="Order History"
+        showNavButton="true"
+        navButtonPress="onNavBack">
+
+        <content>
+
+            <List id="_IDGenList"
+                items="{
+                    path: '/orders'
+                }">
+
+                <CustomListItem id="_IDGenCustomListItem">
+                    <HBox id="_IDGenHBox"
+                        justifyContent="SpaceBetween"
+                        alignItems="Center"
+                        width="100%">
+
+                        <VBox id="_IDGenVBox2">
+                            <Text id="_IDGenText9" text="{product}" />
+                            <Text id="_IDGenText10" text="Qty: {quantity} | Total: ₹{total}" />
+                            <Text id="_IDGenText11" text="{date}" />
+                        </VBox>
+
+                        <Button id="_IDGenButton2"
+                            text="Delete"
+                            type="Reject"
+                            press="onDeleteOrder" />
+
+                    </HBox>
+                </CustomListItem>
+
+            </List>
+
+        </content>
+
+    </Page>
+</mvc:View>

@@ -1,0 +1,104 @@
+{
+  "_version": "1.81.0",
+  "sap.app": {
+    "id": "com.project.project2.project2",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}"
+  },
+
+  "sap.ui": {
+    "technology": "UI5",
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+
+  "sap.ui5": {
+    "flexEnabled": true,
+
+    "dependencies": {
+      "minUI5Version": "1.144.1",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "com.project.project2.project2.i18n.i18n"
+        }
+      }
+    },
+
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "viewPath": "com.project.project2.project2.view",
+        "controlId": "app",
+        "controlAggregation": "pages",
+        "async": true,
+        "transition": "slide"
+      },
+
+      "routes": [
+        {
+          "name": "RouteMain",
+          "pattern": "",
+          "target": "Main"
+        },
+        {
+          "name": "RouteDetail",
+          "pattern": "detail/{productId}",
+          "target": "Detail"
+        },
+        {
+  "pattern": "orders",
+  "name": "RouteOrders",
+  "target": "TargetOrders"
+}
+
+      ],
+
+      "targets": {
+        "Main": {
+          "viewName": "Main",
+          "viewId": "Main"
+        },
+        "Detail": {
+          "viewName": "Detail",
+          "viewId": "Detail"
+        },
+        "TargetOrders": {
+  "viewName": "Orders",
+  "viewType": "XML",
+  "viewLevel": 1,
+  "viewId": "Orders"
+}
+
+      }
+    },
+
+    "rootView": {
+      "viewName": "com.project.project2.project2.view.App",
+      "type": "XML",
+      "async": true,
+      "id": "app"
+    }
+  }
+}

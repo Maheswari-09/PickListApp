@@ -1,0 +1,32 @@
+<mvc:View
+    controllerName="com.project.project2.project2.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <Page id="_IDGenPage2" title="PICK LIST APP">
+        <content>
+            <VBox id="_IDGenVBox" class="sapUiMediumMargin">
+
+                <Title id="_IDGenTitle" text="PICK LIST APP" level="H2"/>
+
+                <ComboBox id="_IDGenComboBox"
+                    width="300px"
+                    items="{/products}"
+                    selectionChange="onSelectProduct">
+
+                    <core:Item id="_IDGenItem"
+                        key="{id}"
+                        text="{name}" />
+                </ComboBox>
+                <Button id="_IDGenButton"
+    text="View Orders"
+    type="Emphasized"
+    press="onViewOrders"/>
+
+
+            </VBox>
+        </content>
+    </Page>
+
+</mvc:View>
